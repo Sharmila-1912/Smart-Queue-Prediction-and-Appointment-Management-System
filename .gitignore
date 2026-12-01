@@ -1,0 +1,16 @@
+# Maven
+backend/target/
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+
+# Environment and IDE files
+.env
+.env.*
+.vscode/
+.idea/
+
+# Logs
+*.log
+

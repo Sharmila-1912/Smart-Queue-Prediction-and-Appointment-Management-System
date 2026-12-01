@@ -1,0 +1,12 @@
+:root{--b:#1565c0;--bg:#f2f6fb;--t:#1b2a3a}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--t)}
+header{background:var(--b);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 24px}h1{font-size:20px;margin:0}main{max-width:1100px;margin:20px auto;padding:0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}.card{background:#fff;border-radius:10px;padding:16px;box-shadow:0 1px 4px #0002;display:flex;flex-direction:column;gap:8px}
+.auth{max-width:380px;margin:40px auto}input,select{padding:9px;border:1px solid #bcc8d6;border-radius:6px;font-size:14px}
+button{background:var(--b);color:#fff;border:0;border-radius:6px;padding:8px 12px;cursor:pointer}button:disabled{opacity:.4;cursor:not-allowed}
+button.ghost{background:#fff;color:var(--b);border:1px solid var(--b);margin:2px}button.sel{background:var(--b)}button.danger{background:#c62828}
+a{color:var(--b);cursor:pointer;font-size:14px}.err{color:#c62828;margin:0}small{color:#667}.slots{display:flex;flex-wrap:wrap;gap:4px}
+.row{display:flex;gap:12px;align-items:center;border-top:1px solid #e3e9f0;padding:10px 0;justify-content:space-between}.row>div:nth-child(2){flex:1}
+.token{background:#e3f0ff;color:var(--b);font-weight:700;font-size:20px;border-radius:8px;min-width:48px;text-align:center;padding:8px}
+.wait{color:#2e7d32;margin-top:4px}.badge{font-size:11px;padding:2px 8px;border-radius:10px;background:#e0e0e0}.badge.em{background:#c62828;color:#fff}.badge.IN_CONSULTATION{background:#ffd54f}.badge.COMPLETED{background:#a5d6a7}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:16px}.stat{background:#fff;border-radius:10px;padding:14px;text-align:center;box-shadow:0 1px 4px #0002}.stat b{display:block;font-size:26px;color:var(--b)}
+.bar{display:flex;gap:4px;flex-wrap:wrap;margin:6px 0 12px}.bar span{background:#e3f0ff;padding:4px 8px;border-radius:4px;font-size:12px}.bar span.em{background:#ffcdd2}
